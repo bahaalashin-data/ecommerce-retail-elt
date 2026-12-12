@@ -23,6 +23,12 @@
     "Power BI",
     "CSV"
   ],
+  "links": [
+    {
+      "label": "View HTML Dashboard",
+      "href": "https://claude.ai/artifact/Xe13YgPWVBTRcGQXkEZCjG"
+    }
+  ],
   "screenshots": [
     {
       "src": "retail_dbt/assets/dbt_lineage.png",
@@ -31,6 +37,10 @@
     {
       "src": "retail_dbt/assets/ecommerce-retail-elt_dashboard.png",
       "caption": "Power BI Executive Dashboard"
+    },
+    {
+      "src": "retail_dbt/assets/html_dashboard.png",
+      "caption": "Interactive HTML Executive Dashboard"
     }
   ]
 }
