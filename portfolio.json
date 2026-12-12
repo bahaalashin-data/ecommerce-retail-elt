@@ -27,6 +27,10 @@
     {
       "src": "retail_dbt/assets/dbt_lineage.png",
       "caption": "dbt lineage from the staging view to the analytics marts"
+    },
+    {
+      "src": "retail_dbt/assets/ecommerce-retail-elt_dashboard.png",
+      "caption": "Power BI Executive Dashboard"
     }
   ]
 }

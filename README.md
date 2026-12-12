@@ -101,7 +101,9 @@ Export these dbt models from the `analytics` schema and save them in `exports/`:
 | `analytics.mart_customer_metrics` | `mart_customer_metrics.csv` |
 | `analytics.mart_cohort_retention` | `mart_cohort_retention.csv` |
 
-Import the CSV files into Power BI to build revenue, AOV, customer churn, and cohort-retention visuals. Replace the local CSV files with fresh exports when you want to refresh the dashboard. Power BI screenshots can be added here when they are ready.
+Import the CSV files into Power BI to build revenue, AOV, customer churn, and cohort-retention visuals. Replace the local CSV files with fresh exports when you want to refresh the dashboard.
+
+![Power BI Executive Dashboard](retail_dbt/assets/ecommerce-retail-elt_dashboard.png)
 
 ---
 
