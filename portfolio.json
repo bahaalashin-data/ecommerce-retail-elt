@@ -1,0 +1,32 @@
+{
+  "title": "E-Commerce Retail ELT Pipeline",
+  "tagline": "An end-to-end pipeline that loads 1M+ retail transactions from Kaggle into Supabase, builds and tests analytics marts with dbt, and prepares local CSV exports for Power BI.",
+  "label": "Data Engineering",
+  "problem": [
+    "Raw retail transactions need consistent cleaning and validation before they can support reliable business analysis.",
+    "Sales, customer, and cohort-retention insights need to be available to Power BI without a direct connection to Supabase."
+  ],
+  "solution": [
+    "Use Python and the Kaggle API to load the Online Retail II dataset into the raw schema in Supabase.",
+    "Build a dbt staging view to standardize fields, cast data types, calculate line-item sales, and filter cancelled invoices and invalid transactions.",
+    "Create analytics marts for monthly sales, customer metrics, and cohort retention, with dbt schema tests for data quality.",
+    "Export the marts as local CSV files for Power BI. Run dbt build to rebuild the marts from the existing raw table without rerunning ingestion."
+  ],
+  "stack": [
+    "Python",
+    "Kaggle API",
+    "Pandas",
+    "SQLAlchemy",
+    "PostgreSQL",
+    "Supabase",
+    "dbt Core",
+    "Power BI",
+    "CSV"
+  ],
+  "screenshots": [
+    {
+      "src": "retail_dbt/assets/dbt_lineage.png",
+      "caption": "dbt lineage from the staging view to the analytics marts"
+    }
+  ]
+}
