@@ -109,7 +109,7 @@ Import the CSV files into Power BI to build revenue, AOV, customer churn, and co
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/ecommerce-retail-elt.git
+   git clone https://github.com/bahaalashin-data/ecommerce-retail-elt.git
    cd ecommerce-retail-elt
    ```
 
