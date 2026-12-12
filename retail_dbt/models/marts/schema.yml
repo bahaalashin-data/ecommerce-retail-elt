@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: mart_monthly_sales
+    description: "Monthly gross sales before returns, order volume, and Average Order Value (AOV) by country."
+    columns:
+      - name: sales_month
+        tests:
+          - not_null
+      - name: total_revenue
+        tests:
+          - not_null
+
+  - name: mart_customer_metrics
+    description: "Customer metrics based on positive sales only. Country is taken from the customer's latest transaction with a non-empty country."
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+
+  - name: mart_cohort_retention
+    description: "Monthly cohort retention analysis tracking customer return rates over subsequent months."
+    columns:
+      - name: cohort_month
+        tests:
+          - not_null
+      - name: retention_rate_pct
+        tests:
+          - not_null

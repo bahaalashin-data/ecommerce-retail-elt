@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw_retail
+    database: "{{ target.database }}"
+    schema: raw
+    tables:
+      - name: online_retail_raw
+        description: "Raw transactional data from Online Retail II UCI dataset"

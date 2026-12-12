@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_retail_transactions
+    description: "Positive retail sales lines excluding cancellations, returns, missing customers, and non-positive prices."
+    columns:
+      - name: invoice_id
+        description: "Unique identifier for each invoice"
+        tests:
+          - not_null
+
+      - name: customer_id
+        description: "Unique identifier for each customer"
+        tests:
+          - not_null
+
+      - name: total_amount
+        description: "Positive line-item sales amount; returns are excluded, so this is gross sales before returns."
+        tests:
+          - not_null

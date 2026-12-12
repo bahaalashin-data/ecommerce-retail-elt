@@ -1,0 +1,8 @@
+venv/
+.env
+data/
+exports/
+logs/
+retail_dbt/target/
+retail_dbt/dbt_packages/
+retail_dbt/logs/
